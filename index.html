@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="">
+
+<head>
+    <title>JS injection</title>
+</head>
+
+<body>
+    <div id="comments"></div>
+    <div id="form">
+        <input id="newComment" type="text"><br>
+        <input id="submit" type="button" value="Add comment" onclick="addComment()">
+    </div>
+        <!-- <div onmouseenter="alert('Hacked')">This is a suspicious comment</div> -->
+    <script>
+        function addComment() {
+            const text = document.getElementById("newComment").value;
+            document.getElementById("newComment").value = "";
+            console.log("adding " + text)
+            const newDiv = document.createElement("div");
+            newDiv.classList.add("comment");
+            newDiv.innerHTML = text;
+            document.getElementById("comments").appendChild(newDiv);
+        }
+    </script>
+</body>
+
+</html>
