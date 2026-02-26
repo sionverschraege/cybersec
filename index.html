@@ -8,10 +8,10 @@
 <body>
     <div id="comments"></div>
     <div id="form">
-        <input id="newComment" type="text"><br>
+        <textarea id="newComment" rows="4" cols="50"></textarea><br>
         <input id="submit" type="button" value="Add comment" onclick="addComment()">
     </div>
-        <!-- <div onmouseenter="alert('Hacked')">This is a suspicious comment</div> -->
+    <!-- <div onmouseenter="alert('Hacked')">This is a suspicious comment</div> -->
     <script>
         function addComment() {
             const text = document.getElementById("newComment").value;
